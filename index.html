@@ -1,11 +1,179 @@
 <!DOCTYPE html>
 <html lang="es">
 <head>
-  <meta charset="utf-8">
-  <title>Raíces Afro de Santander</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raíces Afro Santander | Memoria y Rutas</title>
+  <!-- Aquí se conecta con la carpeta css -->
+  <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body>
-  <h1>Raíces Afro de Santander</h1>
-  <p>Sitio en construcción.</p>
+
+  <header class="navbar">
+    <div class="container nav-content">
+      <a href="#inicio" class="logo">Raíces Afro <span>Santander</span></a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">☰</button>
+      <nav id="navMenu" class="nav-links">
+        <a href="#cifras">Cifras</a>
+        <a href="#legado">Legado</a>
+        <a href="#derechos">Leyes</a>
+        <a href="#rutas">Trámites</a>
+        <a href="#educacion">Cátedra Afro</a>
+        <a href="#organizaciones">Organizaciones</a>
+        <a href="#biblioteca">Biblioteca</a>
+      </nav>
+    </div>
+  </header>
+
+  <section id="inicio" class="hero">
+    <div class="container">
+      <span class="badge">Centro de Información Digital • Santander</span>
+      <h1>Visibilizando la memoria, cultura y derechos de la población afrocolombiana en Santander</h1>
+      <p>Sistema de información comunitario diseñado para preservar nuestra historia, fortalecer la identidad cultural y facilitar el acceso a rutas institucionales.</p>
+      <div class="hero-buttons">
+        <a href="#rutas" class="btn btn-primary">Consultar Rutas y Trámites</a>
+        <a href="#legado" class="btn btn-secondary">Explorar Legado Cultural</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="cifras" class="section bg-light">
+    <div class="container">
+      <h2>Contexto y Cifras Clave</h2>
+      <p class="section-subtitle">Indicadores estadísticos de referencia sobre acceso y conectividad de la población NARP (DANE).</p>
+      <div class="grid-3">
+        <div class="card stat-card">
+          <h3>88.0%</h3>
+          <p><strong>Uso de celular:</strong> Principal dispositivo de acceso a internet, justificando el diseño prioritario para móviles.</p>
+        </div>
+        <div class="card stat-card">
+          <h3>36.6%</h3>
+          <p><strong>Internet en zona rural:</strong> Porcentaje de hogares rurales afro con conectividad, evidenciando brechas de acceso.</p>
+        </div>
+        <div class="card stat-card">
+          <h3>1.3%</h3>
+          <p><strong>Referencia Santander:</strong> Proporción en encuestas nacionales (sujeta a baja precisión muestral; requiere validación censal local).</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="legado" class="section">
+    <div class="container">
+      <h2>Legado Cultural y Memoria Viva</h2>
+      <p class="section-subtitle">Saberes, expresiones artísticas y tradiciones que construyen identidad en el territorio santandereano.</p>
+      <div class="grid-2">
+        <article class="card">
+          <span class="tag">Oralidad y Memoria</span>
+          <h3>Relatos y Saberes Ancestrales</h3>
+          <p>Recopilación de historias de vida, medicina tradicional y memoria histórica de familias asentadas en el Área Metropolitana de Bucaramanga y el Magdalena Medio.</p>
+        </article>
+        <article class="card">
+          <span class="tag">Identidad y Territorio</span>
+          <h3>Gastronomía, Música y Festividades</h3>
+          <p>Expresiones culinarias, ritmos tradicionales y encuentros culturales liderados por las colonias y asociaciones afro en Santander.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="derechos" class="section bg-light">
+    <div class="container">
+      <h2>Derechos y Marco Legal</h2>
+      <p class="section-subtitle">Normatividad fundamental que protege a las comunidades Negras, Afrocolombianas, Raizales y Palenqueras (NARP).</p>
+      <div class="grid-2">
+        <div class="card">
+          <h3>Constitución Política de 1991 (Art. 7 y AT 55)</h3>
+          <p>Reconoce y protege la diversidad étnica y cultural de la Nación colombiana.</p>
+        </div>
+        <div class="card">
+          <h3>Ley 70 de 1993 (Ley de Comunidades Negras)</h3>
+          <p>Establece mecanismos para proteger la identidad cultural, fomentar el desarrollo social y crear la Cátedra de Estudios Afrocolombianos.</p>
+        </div>
+        <div class="card">
+          <h3>Convenio 169 OIT / Ley 21 de 1991</h3>
+          <p>Garantiza el derecho fundamental a la <strong>Consulta Previa</strong> ante proyectos o medidas que afecten directamente a las comunidades.</p>
+        </div>
+        <div class="card">
+          <h3>Ley 1482 de 2011 (Ley Antidiscriminación)</h3>
+          <p>Sanciona penalmente los actos de racismo y discriminación por motivos de raza, etnia o origen.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="rutas" class="section">
+    <div class="container">
+      <h2>Asistente de Rutas y Trámites Institucionales</h2>
+      <p class="section-subtitle">Selecciona la gestión que necesitas realizar para visualizar el flujo simplificado, requisitos y enlace oficial.</p>
+      <div class="assistant-box">
+        <label for="tramiteSelect"><strong>¿Qué gestión deseas realizar hoy?</strong></label>
+        <select id="tramiteSelect" class="select-input">
+          <option value="autorreconocimiento">1. Certificado de Autorreconocimiento Afro (MinInterior)</option>
+          <option value="icetex">2. Crédito Condonable / Beca Educación Superior (FECECN - ICETEX)</option>
+          <option value="militar">3. Exoneración de Servicio Militar y Libreta Militar</option>
+          <option value="organizacion">4. Registro de Consejo Comunitario u Organización de Base</option>
+        </select>
+        <div id="tramiteResultado" class="tramite-result"></div>
+      </div>
+      <p class="update-note">Los trámites ante el Estado son gratuitos y no requieren intermediarios.</p>
+    </div>
+  </section>
+
+  <section id="educacion" class="section bg-light">
+    <div class="container">
+      <h2>Educación y Cátedra de Estudios Afrocolombianos</h2>
+      <p class="section-subtitle">Recursos pedagógicos y normativos (Decreto 1122 de 1998) para docentes y estudiantes de Santander.</p>
+      <div class="card">
+        <h3>Implementación en Instituciones Educativas</h3>
+        <p>La Cátedra Afrocolombiana es obligatoria en los currículos escolares. Este espacio articula experiencias documentadas en instituciones de Floridablanca y Bucaramanga, calendarios de conmemoración (como el 21 de mayo) y orientaciones pedagógicas.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="organizaciones" class="section">
+    <div class="container">
+      <h2>Directorio de Organizaciones en Santander</h2>
+      <p class="section-subtitle">Colectivos, fundaciones y expresiones organizativas identificadas en el departamento.</p>
+      <div class="grid-3">
+        <div class="card"><h3>FAQUI</h3><p>Organización de base con presencia y trabajo comunitario en Santander.</p></div>
+        <div class="card"><h3>FACOS</h3><p>Asociación enfocada en la articulación social y cultural afro en el departamento.</p></div>
+        <div class="card"><h3>AMINA</h3><p>Asociación de mujeres y liderazgo comunitario afrocolombiano en la región.</p></div>
+        <div class="card"><h3>Colonia Horizonte Chocoano</h3><p>Espacio de integración cultural y preservación de tradiciones en Santander.</p></div>
+        <div class="card"><h3>Hormiguitas Afrodescendientes</h3><p>Iniciativa enfocada en procesos formativos, niñez y visibilización cultural.</p></div>
+      </div>
+      <p class="update-note"><em>Nota: Los datos de contacto directo se publican previa autorización expresa (Ley 1581 de 2012).</em></p>
+    </div>
+  </section>
+
+  <section id="biblioteca" class="section bg-light">
+    <div class="container">
+      <h2>Biblioteca Digital y Enlaces Oficiales</h2>
+      <p class="section-subtitle">Repositorios abiertos y portales institucionales de consulta gratuita.</p>
+      <ul class="resource-list">
+        <li>
+          <strong>Ventanilla Única – Ministerio del Interior (DACNRP):</strong> Portal oficial para autorreconocimiento y registro de organizaciones. 
+          <a href="https://www.mininterior.gov.co/direccion-de-asuntos-para-comunidades-negras-afrocolombianas-raizales-y-palenqueras/" target="_blank" rel="noopener">Visitar portal →</a>
+        </li>
+        <li>
+          <strong>Señal Memoria – Diversidad Étnica de Colombia:</strong> Archivo sonoro y audiovisual sobre historia, música y memoria afrocolombiana. 
+          <a href="https://www.senalmemoria.co/articulos/diversidad-etnica-de-colombia" target="_blank" rel="noopener">Explorar archivo →</a>
+        </li>
+        <li>
+          <strong>Biblioteca de Literatura Afrocolombiana (Banrepcultural):</strong> Colección digital abierta de autores, historia y tradición oral afro. 
+          <a href="https://www.banrepcultural.org/" target="_blank" rel="noopener">Consultar colección →</a>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <p><strong>Raíces Afro Santander</strong> • Proyecto de Trabajo Comunitario (Ingeniería Industrial)</p>
+    </div>
+  </footer>
+
+  <!-- Aquí se conecta con la carpeta js -->
+  <script src="js/main.js"></script>
 </body>
 </html>
